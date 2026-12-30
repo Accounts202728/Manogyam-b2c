@@ -1,0 +1,8 @@
+{
+  "name": "Remix Manogyam B2C — Business Workspace",
+  "description": "Mobile-first B2C e-commerce platform for Manogyam and Quick Fit fitness accessories, sports goods, and home \u0026 kitchen essentials with Noida \u0026 Bangalore warehouse-aware inventory and Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
